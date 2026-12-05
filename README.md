@@ -83,6 +83,16 @@ What each job really does, and which ones AI companies hire for most: [AI Career
 - **[AI Engineer vs Forward Deployed Engineer](https://ai2hired.org/compare/ai-engineer-vs-forward-deployed-engineer/?from=github):** AI engineers build inside a product team; forward deployed engineers build with customers.
 - **[ML Engineer vs MLOps Engineer](https://ai2hired.org/compare/ml-engineer-vs-mlops-engineer/?from=github):** ML engineers make the models good; MLOps engineers make every model easy to ship and run.
 - **[AI Governance vs AI Security](https://ai2hired.org/compare/ai-governance-vs-ai-security/?from=github):** AI governance sets the rules for using AI; AI security tests and defends the systems.
+- **[AI Product Manager vs AI Consultant](https://ai2hired.org/compare/ai-product-manager-vs-ai-consultant/?from=github):** AI product managers own one product over time; AI consultants advise many teams on using AI.
+- **[AI Consultant vs Digital Transformation Manager](https://ai2hired.org/compare/ai-consultant-vs-digital-transformation-manager/?from=github):** AI consultants find where AI adds value; transformation leads make the change stick.
+- **[AI Engineer vs AI Architect](https://ai2hired.org/compare/ai-engineer-vs-ai-architect/?from=github):** AI engineers build AI systems hands-on; architects design how they fit across the organization.
+- **[Solutions Engineer vs AI Consultant](https://ai2hired.org/compare/solutions-engineer-vs-ai-consultant/?from=github):** Solutions engineers make AI work in client systems; AI consultants decide where AI is worth using.
+- **[AI Engineer vs MLOps Engineer](https://ai2hired.org/compare/ai-engineer-vs-mlops-engineer/?from=github):** AI engineers build products on models; MLOps engineers build the platforms that run them.
+- **[AI Governance vs Data Governance](https://ai2hired.org/compare/ai-governance-vs-data-governance/?from=github):** AI governance keeps AI systems safe and compliant; data governance keeps data trusted.
+- **[Data Engineer vs MLOps Engineer](https://ai2hired.org/compare/data-engineer-vs-mlops-engineer/?from=github):** Data engineers build the pipelines that feed AI; MLOps engineers run the systems that serve it.
+- **[AI Engineer vs AI Automation Engineer](https://ai2hired.org/compare/ai-engineer-vs-ai-automation-engineer/?from=github):** AI engineers build AI products; automation engineers wire AI into existing business workflows.
+- **[AI Researcher vs ML Engineer](https://ai2hired.org/compare/ai-research-vs-ml-engineer/?from=github):** AI researchers invent new methods and models; ML engineers turn models into reliable products.
+- **[Data Scientist vs ML Engineer](https://ai2hired.org/compare/data-scientist-vs-ml-engineer/?from=github):** Data scientists turn data into answers and models; ML engineers make models run in production.
 
 ## The curriculum, season by season
 
